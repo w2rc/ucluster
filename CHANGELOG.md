@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.1.1
+
+A dependency refresh. The clustering algorithms are unchanged.
 
 ### Changed
 

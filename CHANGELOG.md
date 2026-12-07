@@ -5,9 +5,10 @@
 ### Changed
 
 - Dependencies refreshed to their latest releases and floors pinned to match
-  (sentence-transformers `6.2.0`, scikit-learn `1.9.1`, nltk `3.10.4`,
-  visidata `3.4`, plus the transitive stack, including torch `2.14` and
-  huggingface-hub `2.x`).
+  (sentence-transformers `6.3.0`, scikit-learn `1.9.1`, nltk `3.10.4`,
+  visidata `3.5`, loguru `0.8.0`, plus the transitive stack, including
+  torch `2.15` and transformers `5.26`).
+- Dev tooling refreshed to pytest `9.2.0`, ruff `0.17.6` and ty `1.2.0`.
 - The `Encoder` protocol now takes the texts positionally and
   `show_progress_bar` by keyword, matching how `FuzzyClusterer` calls it and
   the sentence-transformers 6 `encode` signature.
